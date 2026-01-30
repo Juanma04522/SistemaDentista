@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiSistema.App/MiSistema.App.csproj" />
+  <Project Path="MiSistema/MiSistema.csproj" />
+</Solution>
